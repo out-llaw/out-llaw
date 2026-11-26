@@ -4,7 +4,6 @@
 
 <img src="https://file.garden/aOvxYPBe6gwrFoVB/HTLhpk_XkAAoQYF.jpg">
 
-read my [fluffle](https://fluffle.cc/yanderism) before u interact
 
 <details align="center">
 <summary>  Tysm  </summary>
